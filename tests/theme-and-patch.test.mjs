@@ -60,6 +60,89 @@ test('CSS override file contains valid balanced braces and targets verified Orca
   assert.ok(css.includes('[data-word-fade] [data-word]'));
   assert.ok(css.includes('.bg-chat-user-surface'));
   assert.ok(css.includes('.native-chat-composer-card'));
+
+  // Never silently overwrite user font-family settings on :root or chat containers
+  assert.equal(/--app-font-family\s*:/.test(css), false, 'Must not overwrite --app-font-family');
+  assert.equal(/--chat-font-family\s*:/.test(css), false, 'Must not overwrite --chat-font-family');
+  assert.equal(/--chat-code-font-family\s*:/.test(css), false, 'Must not overwrite --chat-code-font-family');
+  assert.equal(/--font-sans\s*:/.test(css), false, 'Must not overwrite --font-sans');
+  assert.equal(/--font-mono\s*:/.test(css), false, 'Must not overwrite --font-mono');
+
+  // Never pollute non-popup [role="listbox"] (e.g. [data-worktree-sidebar] & [data-slot="command-list"])
+  assert.equal(/\[role="listbox"\]/.test(css), false, 'Must not target bare [role="listbox"]');
+  assert.equal(css.includes('.lucide-undo2'), false, 'Must not include nonexistent .lucide-undo2');
+
+  // Every embedded SVG data URI must be well-formed, free of unescaped '#' fragment truncation, and free of non-official icons
+  assert.equal(css.includes('M2.22 4.22a.53.53'), false, 'Must not contain non-official hand-authored plan SVG');
+  for (const token of [
+    '--codex-icon-plan',
+    '--codex-icon-read',
+    '--codex-icon-pencil',
+    '--codex-icon-robot',
+    '--codex-subagent-avatar-0',
+    '--codex-subagent-avatar-7'
+  ]) {
+    assert.ok(css.includes(`${token}:`), `Expected official icon token ${token}`);
+  }
+
+  const svgDataUris = [...css.matchAll(/url\("data:image\/svg\+xml,([^"]+)"\)/g)];
+  assert.ok(svgDataUris.length >= 36, `Expected official monochrome + light/dark subagent SVGs, found ${svgDataUris.length}`);
+  const decodedSvgs = svgDataUris.map(([, payload], idx) => {
+    assert.equal(payload.includes('#'), false, `SVG data URI #${idx + 1} contains unencoded '#' which truncates SVG`);
+    const svg = decodeURIComponent(payload).trim();
+    assert.ok(svg.startsWith('<svg') && svg.endsWith('</svg>'), `SVG data URI #${idx + 1} is not a complete <svg>`);
+    return svg;
+  });
+
+  // Optional byte-for-byte verification against Official Codex app.asar when CODEX_ASAR_PATH is provided
+  const codexAsarPath = process.env.CODEX_ASAR_PATH;
+  if (codexAsarPath && fs.existsSync(codexAsarPath)) {
+    const fd = fs.openSync(codexAsarPath, 'r');
+    try {
+      const hdr = Buffer.alloc(16);
+      fs.readSync(fd, hdr, 0, 16, 0);
+      const jsonLen = hdr.readUInt32LE(12);
+      const jsonBuf = Buffer.alloc(jsonLen);
+      fs.readSync(fd, jsonBuf, 0, jsonLen, 16);
+      const tree = JSON.parse(jsonBuf.toString('utf8').replace(/\0+$/, ''));
+      const baseOffset = 8 + hdr.readUInt32LE(4);
+
+      const standaloneSvgs = new Set();
+      const corpusParts = [];
+      const walk = (node, rel = '') => {
+        if (!node?.files) return;
+        for (const [name, child] of Object.entries(node.files)) {
+          const next = rel ? `${rel}/${name}` : name;
+          if (child.files) {
+            walk(child, next);
+          } else if (
+            child.offset !== undefined &&
+            next.startsWith('webview/assets/') &&
+            (next.endsWith('.svg') || (next.endsWith('.js') && child.size < 2_000_000))
+          ) {
+            const buf = Buffer.alloc(child.size);
+            fs.readSync(fd, buf, 0, child.size, baseOffset + Number(child.offset));
+            const text = buf.toString('utf8');
+            if (next.endsWith('.svg')) standaloneSvgs.add(text.trim());
+            corpusParts.push(text);
+          }
+        }
+      };
+      walk(tree);
+      const corpus = corpusParts.join('\n');
+
+      for (const [idx, svg] of decodedSvgs.entries()) {
+        if (standaloneSvgs.has(svg)) continue;
+        const paths = [...svg.matchAll(/\bd=['"]([^'"]+)['"]/g)].map((m) => m[1]);
+        assert.ok(paths.length > 0, `SVG #${idx + 1} has no path d attribute and is not a standalone official SVG`);
+        for (const d of paths) {
+          assert.ok(corpus.includes(d), `SVG #${idx + 1} path d not found verbatim in Official Codex app.asar: ${d.slice(0, 60)}`);
+        }
+      }
+    } finally {
+      fs.closeSync(fd);
+    }
+  }
 });
 
 test('applyRendererCssPatch preserves exact byte length for desktop entries, is idempotent, survives updates, and restores byte-for-byte', () => {
