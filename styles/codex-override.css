@@ -2502,7 +2502,20 @@ div:has(> .titlebar) > div > [data-workspace-shell-content] {
   box-shadow: none !important;
 }
 
-/* Official Codex Purple Git Branch Indicator in Sidebar Rows */
+/* Official Codex Sidebar Child Rows (`.Navigation-bibgtK`):
+ * Keep `[data-worktree-card-status-slot]` as clean leading blank space on idle/done rows
+ * so titles align directly under project headers, showing only active/unread/error signals */
+[data-worktree-card-status-slot] {
+  min-width: 16px !important;
+}
+
+[data-worktree-card-status-slot] span:is(.bg-emerald-500, .bg-neutral-500\/40, .bg-muted-foreground),
+[data-worktree-card-status-slot] svg:is(.lucide-git-branch, .lucide-moon),
+[data-worktree-card-status-slot] .group\/unread:not(:focus-visible) > svg.lucide-circle {
+  opacity: 0 !important;
+}
+
+/* Official Codex Purple Git Branch Indicator in Sidebar Rows (meta row) */
 [data-worktree-card-surface] svg.lucide-git-branch {
   color: light-dark(var(--purple-500), var(--purple-300)) !important;
 }
