@@ -1,0 +1,17 @@
+{
+  "name": "orca-theme-codex",
+  "version": "1.0.0",
+  "type": "module",
+  "license": "MIT",
+  "description": "Codex Desktop theme plugin (app + syntax + terminal) and pure CSS streaming/chat override patcher for Orca.",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jenfonro/orca-theme-codex.git"
+  },
+  "scripts": {
+    "apply": "node ./scripts/apply-codex-theme.mjs apply",
+    "restore": "node ./scripts/apply-codex-theme.mjs restore",
+    "status": "node ./scripts/apply-codex-theme.mjs status",
+    "test": "node --test ./tests/theme-and-patch.test.mjs"
+  }
+}

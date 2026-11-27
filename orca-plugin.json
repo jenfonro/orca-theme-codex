@@ -1,0 +1,41 @@
+{
+  "manifestVersion": 2,
+  "id": "theme-codex",
+  "publisher": "jenfonro",
+  "name": "Codex Theme for Orca",
+  "version": "1.0.0",
+  "execution": "data",
+  "description": "Codex Desktop inspired light and dark application, code syntax, and terminal themes for Orca.",
+  "license": "MIT",
+  "repository": "https://github.com/jenfonro/orca-theme-codex",
+  "engines": {
+    "orca": ">=1.4.246"
+  },
+  "contributes": {
+    "themes": [
+      {
+        "id": "codex-light",
+        "title": "Codex Light",
+        "path": "themes/codex-light.json"
+      },
+      {
+        "id": "codex-dark",
+        "title": "Codex Dark",
+        "path": "themes/codex-dark.json"
+      }
+    ],
+    "terminalThemes": [
+      {
+        "id": "codex-light",
+        "title": "Codex Light",
+        "path": "terminal/codex-light.json"
+      },
+      {
+        "id": "codex-dark",
+        "title": "Codex Dark",
+        "path": "terminal/codex-dark.json"
+      }
+    ]
+  },
+  "capabilities": []
+}
