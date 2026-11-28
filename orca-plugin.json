@@ -3,13 +3,15 @@
   "id": "theme-codex",
   "publisher": "jenfonro",
   "name": "Codex Theme for Orca",
-  "version": "1.0.0",
-  "execution": "data",
-  "description": "Codex Desktop inspired light and dark application, code syntax, and terminal themes for Orca.",
+  "version": "1.1.0",
+  "execution": "trusted-worker",
+  "main": "plugin/worker.mjs",
+  "pluginApi": 1,
+  "description": "Codex Desktop light and dark application, syntax, and terminal themes with automatic non-destructive UI styling for Orca.",
   "license": "MIT",
   "repository": "https://github.com/jenfonro/orca-theme-codex",
   "engines": {
-    "orca": ">=1.4.246"
+    "orca": ">=1.4.248"
   },
   "contributes": {
     "themes": [
@@ -35,7 +37,30 @@
         "title": "Codex Dark",
         "path": "terminal/codex-dark.json"
       }
+    ],
+    "commands": [
+      {
+        "id": "codex.apply",
+        "title": "Codex Theme: Sync / Repair UI Override"
+      },
+      {
+        "id": "codex.restore",
+        "title": "Codex Theme: Remove HTML Override Patch"
+      }
+    ],
+    "statusBarItems": [
+      {
+        "id": "codex-status",
+        "text": "Codex",
+        "icon": "refresh",
+        "tooltip": "Codex Theme UI Override",
+        "command": "codex.apply"
+      }
     ]
   },
-  "capabilities": []
+  "capabilities": [
+    {
+      "kind": "notifications:show"
+    }
+  ]
 }

@@ -1723,7 +1723,7 @@ pre[data-native-chat-code-content]:not([data-native-chat-code-block] *):not(.gro
   line-height: 1;
 }
 
-[data-composer-control="model"] button {
+[data-composer-control="model"] button:is([data-slot="button"], :has([data-composer-label])) {
   height: var(--spacing-token-button-composer) !important;
   padding-inline: calc(var(--spacing) * 2) !important;
   border-radius: var(--radius-full) !important;
@@ -2817,7 +2817,7 @@ div:has(> .titlebar) > div > [data-workspace-shell-content] {
  * ========================================================================== */
 [data-slot="input"]:not([data-composer-field] *):not([data-slot="command-input"]),
 [data-slot="textarea"]:not([data-composer-field] *),
-textarea:not([data-composer-field] *):not(.xterm-helper-textarea),
+#root textarea:not([data-composer-field] *):not(.xterm-helper-textarea),
 [data-slot="select-trigger"]:not([data-composer-field] *) {
   border-radius: var(--radius-xl) !important;
   corner-shape: var(--codex-corner-shape);
@@ -2830,14 +2830,14 @@ textarea:not([data-composer-field] *):not(.xterm-helper-textarea),
 
 [data-slot="input"]:not([data-composer-field] *):not([data-slot="command-input"])::placeholder,
 [data-slot="textarea"]:not([data-composer-field] *)::placeholder,
-textarea:not([data-composer-field] *):not(.xterm-helper-textarea)::placeholder {
+#root textarea:not([data-composer-field] *):not(.xterm-helper-textarea)::placeholder {
   color: var(--color-text-tertiary) !important;
 }
 
 [data-slot="input"]:not([data-composer-field] *):not([data-slot="command-input"]):is(:focus, :focus-visible),
 [data-slot="input-group"]:not([data-composer-field] *):focus-within,
 [data-slot="textarea"]:not([data-composer-field] *):is(:focus, :focus-visible),
-textarea:not([data-composer-field] *):not(.xterm-helper-textarea):is(:focus, :focus-visible),
+#root textarea:not([data-composer-field] *):not(.xterm-helper-textarea):is(:focus, :focus-visible),
 [data-slot="select-trigger"]:not([data-composer-field] *):is(:focus, :focus-visible) {
   border-color: var(--app-color-border-focus) !important;
   box-shadow: 0 0 0 1px var(--app-color-border-focus) !important;
@@ -2917,7 +2917,7 @@ textarea:not([data-composer-field] *):not(.xterm-helper-textarea):is(:focus, :fo
  * 15. Dropdowns, Context Menus, Popovers, Select Menus, Tooltips & Toasts
  *     Verbatim from Official Codex `37db142f0dbf.css` (`.MenuList-Z_ax9d` + `.MenuItem-FhQcPS`)
  * ========================================================================== */
-[role="menu"],
+:is(#root, [data-radix-popper-content-wrapper]) [role="menu"],
 [data-slot="dropdown-menu-content"],
 [data-slot="dropdown-menu-sub-content"],
 [data-slot="context-menu-content"],
@@ -2939,7 +2939,7 @@ textarea:not([data-composer-field] *):not(.xterm-helper-textarea):is(:focus, :fo
 /* Exclude `.p-0` (`variant="picker"` composite popups like New-Tab Agent Picker & Status Bar Usage)
  * so their full-bleed header/footer dividers remain flush with the popup edges */
 :is(
-  [role="menu"],
+  :is(#root, [data-radix-popper-content-wrapper]) [role="menu"],
   [data-slot="dropdown-menu-content"],
   [data-slot="dropdown-menu-sub-content"],
   [data-slot="context-menu-content"],
@@ -2949,9 +2949,9 @@ textarea:not([data-composer-field] *):not(.xterm-helper-textarea):is(:focus, :fo
   padding: 6px !important;
 }
 
-[role="menuitem"],
-[role="menuitemcheckbox"],
-[role="menuitemradio"],
+:is(#root, [data-radix-popper-content-wrapper]) [role="menuitem"],
+:is(#root, [data-radix-popper-content-wrapper]) [role="menuitemcheckbox"],
+:is(#root, [data-radix-popper-content-wrapper]) [role="menuitemradio"],
 [data-slot="dropdown-menu-item"],
 [data-slot="context-menu-item"],
 [data-slot="select-item"],
@@ -2962,9 +2962,9 @@ textarea:not([data-composer-field] *):not(.xterm-helper-textarea):is(:focus, :fo
 }
 
 :is(
-  [role="menuitem"],
-  [role="menuitemcheckbox"],
-  [role="menuitemradio"],
+  :is(#root, [data-radix-popper-content-wrapper]) [role="menuitem"],
+  :is(#root, [data-radix-popper-content-wrapper]) [role="menuitemcheckbox"],
+  :is(#root, [data-radix-popper-content-wrapper]) [role="menuitemradio"],
   [data-slot="dropdown-menu-item"],
   [data-slot="context-menu-item"],
   [data-slot="select-item"],
@@ -2974,9 +2974,9 @@ textarea:not([data-composer-field] *):not(.xterm-helper-textarea):is(:focus, :fo
 }
 
 :is(
-  [role="menuitem"],
-  [role="menuitemcheckbox"],
-  [role="menuitemradio"],
+  :is(#root, [data-radix-popper-content-wrapper]) [role="menuitem"],
+  :is(#root, [data-radix-popper-content-wrapper]) [role="menuitemcheckbox"],
+  :is(#root, [data-radix-popper-content-wrapper]) [role="menuitemradio"],
   [data-slot="dropdown-menu-item"],
   [data-slot="context-menu-item"],
   [data-slot="select-item"],
@@ -2986,16 +2986,16 @@ textarea:not([data-composer-field] *):not(.xterm-helper-textarea):is(:focus, :fo
   color: var(--color-text) !important;
 }
 
-:is([role="menuitem"], [data-slot="dropdown-menu-item"], [data-slot="context-menu-item"])[data-variant="destructive"] {
+:is(:is(#root, [data-radix-popper-content-wrapper]) [role="menuitem"], [data-slot="dropdown-menu-item"], [data-slot="context-menu-item"])[data-variant="destructive"] {
   color: var(--color-text-danger) !important;
 }
 
-:is([role="menuitem"], [data-slot="dropdown-menu-item"], [data-slot="context-menu-item"])[data-variant="destructive"]:is(:hover, [data-highlighted]) {
+:is(:is(#root, [data-radix-popper-content-wrapper]) [role="menuitem"], [data-slot="dropdown-menu-item"], [data-slot="context-menu-item"])[data-variant="destructive"]:is(:hover, [data-highlighted]) {
   background-color: var(--color-background-danger-surface) !important;
   color: var(--color-text-danger) !important;
 }
 
-:is([role="menu"], [data-slot="select-content"], [data-slot="command-list"]) [role="separator"],
+:is(:is(#root, [data-radix-popper-content-wrapper]) [role="menu"], [data-slot="select-content"], [data-slot="command-list"]) [role="separator"],
 [data-slot="dropdown-menu-separator"],
 [data-slot="context-menu-separator"],
 [data-slot="select-separator"],
