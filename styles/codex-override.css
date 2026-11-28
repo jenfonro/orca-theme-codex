@@ -138,6 +138,8 @@
   --codex-icon-read: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath fill='black' d='M16.3965 5.01128C16.3963 4.93399 16.3489 4.87691 16.293 4.85406L16.2354 4.84332C13.9306 4.91764 12.5622 5.32101 10.665 6.34722V16.3716C11.3851 15.9994 12.0688 15.7115 12.7861 15.5015C13.8286 15.1965 14.9113 15.0633 16.2402 15.0435L16.2979 15.0308C16.353 15.0063 16.3965 14.9483 16.3965 14.8755V5.01128ZM3.54492 14.8765C3.54492 14.9725 3.62159 15.0422 3.70117 15.0435L4.19629 15.0562C5.94062 15.1247 7.26036 15.4201 8.65918 16.0484C8.05544 15.1706 7.14706 14.436 6.17871 14.1109V14.1099C5.56757 13.9045 5.16816 13.3314 5.16797 12.6988V4.98882C4.86679 4.93786 4.60268 4.8999 4.28223 4.87457L3.72754 4.84429C3.62093 4.84079 3.54505 4.92417 3.54492 5.01226V14.8765ZM17.7266 14.8755C17.7266 15.6314 17.1607 16.2751 16.4121 16.3628L16.2598 16.3736C15.0122 16.3922 14.0555 16.5159 13.1602 16.7779C12.2629 17.0404 11.3966 17.4508 10.3369 18.0738C10.129 18.1959 9.87099 18.1958 9.66309 18.0738C7.71455 16.9283 6.31974 16.4689 4.12988 16.3853L3.68164 16.3736C2.85966 16.3614 2.21484 15.6838 2.21484 14.8765V5.01226C2.21497 4.15391 2.93263 3.4871 3.77246 3.51519L4.39844 3.54937C4.67996 3.57191 4.92258 3.60421 5.16797 3.64214V2.51031C5.16797 1.44939 6.29018 0.645615 7.31055 1.15679L7.31152 1.15582C8.78675 1.89511 10.0656 3.33006 10.5352 4.91461C12.3595 3.98907 13.8688 3.58817 16.1924 3.51324L16.3506 3.51714C17.1285 3.5741 17.7264 4.23496 17.7266 5.01128V14.8755ZM6.49805 12.6988C6.49824 12.7723 6.5442 12.8296 6.60254 12.8492L6.96289 12.9859C7.85245 13.3586 8.68125 13.9846 9.33496 14.7496V5.5816C9.08794 4.37762 8.13648 3.1566 6.95801 2.47613L6.71582 2.34527C6.67779 2.32617 6.6337 2.32502 6.58301 2.35796C6.52946 2.39279 6.49805 2.44863 6.49805 2.51031V12.6988Z'/%3E%3C/svg%3E");
   --codex-icon-pencil: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M9.41506 2.54535C10.5566 1.516 12.2884 1.57105 13.3399 2.64105C14.4597 3.72222 14.4959 5.5405 13.3467 6.68988L7.75588 12.2797C7.18583 12.8809 6.45561 13.2881 5.6924 13.4653H5.69045L2.59767 14.1762L2.5967 14.1743C2.4644 14.2058 2.19674 14.2328 1.98342 14.02C1.76937 13.8062 1.79632 13.5371 1.82814 13.4047L2.5381 10.3188C2.71723 9.5224 3.12639 8.8269 3.68752 8.26703L9.30568 2.64887L9.41506 2.54535ZM4.4297 9.01019C3.99658 9.44234 3.69398 9.96492 3.56252 10.5512L3.56154 10.5541L2.99513 13.0063L5.45607 12.4418C6.02206 12.3102 6.56957 12.0068 6.99513 11.558L7.00392 11.5483L11.5254 7.02582L8.96877 4.46918L4.4297 9.01019ZM12.5986 3.38422C11.9258 2.69135 10.7787 2.66298 10.0479 3.39203L10.0469 3.39105L9.71193 3.72602L12.2686 6.28266L12.6045 5.94769C13.3406 5.21146 13.3067 4.06829 12.6113 3.39691L12.5986 3.38422Z' fill-rule='evenodd' clip-rule='evenodd' fill='black'/%3E%3C/svg%3E");
   --codex-icon-robot: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M7.3335 4.82617C7.3335 5.37846 6.88578 5.82617 6.3335 5.82617C5.78121 5.82617 5.3335 5.37846 5.3335 4.82617C5.3335 4.27389 5.78121 3.82617 6.3335 3.82617C6.88578 3.82617 7.3335 4.27389 7.3335 4.82617Z' fill='black'/%3E%3Cpath d='M10.6665 4.82617C10.6665 5.37846 10.2188 5.82617 9.6665 5.82617C9.11422 5.82617 8.6665 5.37846 8.6665 4.82617C8.6665 4.27389 9.11422 3.82617 9.6665 3.82617C10.2188 3.82617 10.6665 4.27389 10.6665 4.82617Z' fill='black'/%3E%3Cpath d='M12.1416 4.27148C12.1416 3.90046 12.1411 3.65254 12.126 3.46191C12.1113 3.27711 12.0847 3.19065 12.0576 3.13574C11.9789 2.9763 11.8499 2.8472 11.6904 2.76855C11.6355 2.7415 11.5498 2.71586 11.3652 2.70117C11.1746 2.68603 10.9267 2.68555 10.5557 2.68555H5.44434C5.07327 2.68555 4.82539 2.68605 4.63477 2.70117C4.44996 2.71586 4.3635 2.74148 4.30859 2.76855C4.14916 2.84723 4.02008 2.97631 3.94141 3.13574C3.91433 3.19065 3.88871 3.27711 3.87402 3.46191C3.8589 3.65254 3.8584 3.90042 3.8584 4.27148C3.8584 5.00556 3.85829 5.52568 3.89062 5.93262C3.9225 6.33359 3.98329 6.58013 4.0791 6.77441C4.28764 7.19707 4.63003 7.53959 5.05273 7.74805C5.247 7.84376 5.49371 7.9037 5.89453 7.93555C6.30145 7.96785 6.82171 7.96875 7.55566 7.96875H8.44434C9.17841 7.96875 9.69853 7.96788 10.1055 7.93555C10.5064 7.90367 10.753 7.84386 10.9473 7.74805C11.37 7.53954 11.7124 7.19715 11.9209 6.77441C12.0167 6.58013 12.0765 6.33357 12.1084 5.93262C12.1407 5.52568 12.1416 5.00556 12.1416 4.27148ZM13.1914 4.27148C13.1914 4.98875 13.1917 5.55746 13.1553 6.01562C13.1184 6.47961 13.0414 6.87502 12.8623 7.23828C12.5516 7.86842 12.0413 8.3787 11.4111 8.68945C11.0479 8.86856 10.6525 8.94555 10.1885 8.98242C9.73031 9.01883 9.1616 9.01855 8.44434 9.01855H7.55566C6.8383 9.01855 6.26876 9.01883 5.81055 8.98242C5.34662 8.94553 4.95112 8.86858 4.58789 8.68945C3.95779 8.3787 3.44746 7.86839 3.13672 7.23828C2.95766 6.87505 2.88062 6.47957 2.84375 6.01562C2.80734 5.55745 2.80762 4.98875 2.80762 4.27148C2.80762 3.91701 2.80792 3.61985 2.82715 3.37793C2.84685 3.13033 2.88968 2.89564 3 2.67188C3.18093 2.30498 3.47783 2.00808 3.84473 1.82715C4.06849 1.71683 4.30318 1.674 4.55078 1.6543C4.7927 1.63507 5.08986 1.63477 5.44434 1.63477H10.5557C10.9099 1.63477 11.2064 1.63508 11.4482 1.6543C11.696 1.67399 11.9314 1.71674 12.1553 1.82715C12.522 2.0081 12.8191 2.30512 13 2.67188C13.1102 2.89557 13.1532 3.13041 13.1729 3.37793C13.1921 3.61985 13.1914 3.91701 13.1914 4.27148Z' fill='black'/%3E%3Cpath d='M7.47461 1.88477V1.33398C7.47461 1.04403 7.71005 0.808594 8 0.808594C8.28995 0.808594 8.52539 1.04403 8.52539 1.33398V1.88477C8.52531 2.17464 8.2899 2.40918 8 2.40918C7.7101 2.40918 7.47469 2.17464 7.47461 1.88477Z' fill='black'/%3E%3Cpath d='M7.99986 10.1309C10.4492 10.1309 12.535 11.6826 13.3309 13.8545C13.4305 14.1267 13.2906 14.4286 13.0184 14.5283C12.7463 14.6278 12.4443 14.4879 12.3446 14.2158C11.6954 12.4443 9.99461 11.1816 7.99986 11.1816C6.00516 11.1817 4.30429 12.4444 3.65513 14.2158C3.55532 14.4879 3.25345 14.628 2.9813 14.5283C2.70915 14.4286 2.56924 14.1267 2.6688 13.8545C3.46467 11.6827 5.55056 10.1309 7.99986 10.1309Z' fill='black'/%3E%3C/svg%3E");
+  --codex-icon-brain: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M10 1.47574C10.6095 1.46931 11.2396 1.65976 11.7256 2.07438C12.1354 2.42408 12.4174 2.91548 12.5049 3.5236C14.3702 4.0819 15.1031 6.40795 14.001 7.95426C14.9972 9.3515 14.5286 11.4203 12.9531 12.2072C12.5783 13.539 11.4845 14.4094 10.3252 14.5148C9.71792 14.57 9.09487 14.4133 8.57423 14.0031C8.35622 13.8313 8.165 13.6181 8.00001 13.3693C7.83501 13.6181 7.64379 13.8313 7.42579 14.0031C6.90515 14.4133 6.28209 14.57 5.67481 14.5148C4.51545 14.4093 3.42065 13.5391 3.04591 12.2072C1.4711 11.42 1.00303 9.35127 1.99903 7.95426C0.89705 6.4082 1.6295 4.08238 3.49415 3.5236C3.58161 2.91542 3.86458 2.4241 4.27442 2.07438C4.7604 1.65976 5.39053 1.46931 6.00001 1.47574C6.60963 1.48225 7.23712 1.68576 7.71973 2.10953C7.82195 2.1993 7.91449 2.2994 8.00001 2.40641C8.08552 2.2994 8.17807 2.1993 8.28028 2.10953C8.76289 1.68576 9.39038 1.48225 10 1.47574ZM7.47462 3.98063C7.47462 3.4732 7.2856 3.12621 7.02637 2.8986C6.75688 2.66202 6.38143 2.5297 5.98829 2.52555C5.59495 2.52146 5.22222 2.64613 4.95606 2.8732C4.70099 3.09087 4.51368 3.42699 4.51368 3.92692C4.51373 4.20888 4.30414 4.4328 4.04395 4.47281C2.6568 4.68651 2.05457 6.43651 2.95411 7.47574C3.19202 7.75064 3.19128 8.16032 2.95411 8.43473C2.17225 9.33976 2.49848 10.8335 3.60743 11.3117C3.79087 11.3908 3.93388 11.543 4.00196 11.7306L4.02637 11.8136L4.07618 11.9953C4.35558 12.8837 5.08221 13.4064 5.76954 13.4689C6.13064 13.5018 6.48256 13.4094 6.77637 13.1779C7.06317 12.9518 7.32836 12.5638 7.47462 11.9445V3.98063ZM8.5254 11.9445C8.67166 12.5638 8.93685 12.9518 9.22364 13.1779C9.51745 13.4094 9.86937 13.5018 10.2305 13.4689C10.9634 13.4022 11.7412 12.8124 11.9736 11.8136L11.9981 11.7306C12.0661 11.543 12.2091 11.3908 12.3926 11.3117L12.5918 11.2101C13.5382 10.6486 13.7788 9.28308 13.0459 8.43473C12.8087 8.16032 12.808 7.75064 13.0459 7.47574L13.126 7.37613C13.907 6.32849 13.2998 4.67983 11.9561 4.47281C11.695 4.43266 11.4848 4.20732 11.4863 3.92399C11.4856 3.42558 11.2986 3.09047 11.044 2.8732C10.7778 2.64613 10.4051 2.52146 10.0117 2.52555C9.61858 2.5297 9.24313 2.66202 8.97364 2.8986C8.74675 3.09782 8.57287 3.38833 8.53321 3.79801L8.5254 3.98063V11.9445Z' fill='black'/%3E%3C/svg%3E");
+  --codex-icon-wrench: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M13.1892 6.42285C13.1892 6.3181 13.1833 6.21463 13.1746 6.1123L12.1755 7.1123C11.2673 8.0205 9.79467 8.0205 8.88647 7.1123C7.97881 6.20423 7.97886 4.73233 8.88647 3.82422L9.88549 2.82422C9.78382 2.81562 9.68096 2.81056 9.5769 2.81055C7.58161 2.81055 5.96375 4.42759 5.96362 6.42285C5.96362 6.49883 5.96585 6.57473 5.97045 6.64941C5.99355 7.0245 6.01126 7.31602 6.01928 7.5332C6.02666 7.73304 6.0298 7.92789 6.00073 8.07715C5.98214 8.17244 5.96215 8.2721 5.92358 8.37402C5.88497 8.47599 5.83314 8.56372 5.78393 8.64746C5.65778 8.86199 5.43743 9.07599 5.15405 9.35938L3.10424 11.4102C2.69418 11.8204 2.69405 12.4853 3.10424 12.8955C3.51444 13.3056 4.17936 13.3055 4.58959 12.8955L6.64037 10.8447C6.92364 10.5615 7.13779 10.3409 7.35229 10.2148C7.43595 10.1657 7.52386 10.1147 7.62573 10.0762C7.72761 10.0376 7.82734 10.0176 7.9226 9.99902C8.07189 9.96998 8.26671 9.97211 8.46655 9.97949C8.68377 9.98751 8.97514 10.0062 9.35033 10.0293C9.42502 10.0339 9.50092 10.0361 9.5769 10.0361C11.5721 10.0359 13.1892 8.41807 13.1892 6.42285ZM14.239 6.42285C14.239 8.99797 12.152 11.0857 9.5769 11.0859C9.47938 11.0859 9.38204 11.0831 9.28588 11.0771C8.90478 11.0537 8.62864 11.0367 8.42748 11.0293C8.32751 11.0256 8.25313 11.0242 8.19799 11.0254C8.1435 11.0266 8.1228 11.0303 8.1228 11.0303C8.01936 11.0504 8.00361 11.056 7.99682 11.0586C7.98976 11.0613 7.97312 11.068 7.88451 11.1201C7.81649 11.1601 7.71987 11.2506 7.38256 11.5879L5.33276 13.6377C4.51249 14.458 3.18236 14.4579 2.36205 13.6377C1.54175 12.8174 1.54175 11.4873 2.36205 10.667L4.41186 8.61719C4.74904 8.28001 4.83866 8.18325 4.87865 8.11523C4.93228 8.02398 4.93858 8.00875 4.94115 8.00195C4.94376 7.99504 4.94943 7.97877 4.96948 7.87598C4.96995 7.87212 4.97233 7.85074 4.97338 7.80176C4.97457 7.74656 4.97415 7.67145 4.97045 7.57129C4.96302 7.37021 4.94605 7.09457 4.9226 6.71387C4.91668 6.61771 4.91381 6.52037 4.91381 6.42285C4.91394 3.84769 7.00171 1.75977 9.5769 1.75977C9.92933 1.7598 10.2732 1.79952 10.6042 1.87402C10.6613 1.88687 10.7462 1.90563 10.8191 1.93066C10.8809 1.95189 10.9676 1.98777 11.0515 2.05664L11.1335 2.13672L11.1794 2.19727C11.2786 2.34284 11.3221 2.52561 11.2966 2.7002C11.2723 2.86677 11.1889 2.98428 11.1365 3.04883C11.0875 3.10896 11.0245 3.17149 10.9792 3.2168L9.62963 4.56641C9.13148 5.06456 9.13148 5.87197 9.62963 6.37012C10.1278 6.86817 10.9352 6.86823 11.4333 6.37012L12.783 5.02051C12.8284 4.97508 12.8906 4.91128 12.9509 4.8623C13.0155 4.80986 13.133 4.72744 13.2996 4.70312L13.3747 4.69629C13.5257 4.69117 13.6777 4.73527 13.8025 4.82031L13.863 4.86621L13.9431 4.94824C14.0117 5.03186 14.0478 5.11799 14.0691 5.17969C14.0941 5.25247 14.1129 5.33745 14.1257 5.39453C14.2003 5.72573 14.239 6.07023 14.239 6.42285Z' fill='black'/%3E%3C/svg%3E");
   --codex-subagent-avatar-0: url("data:image/svg+xml,%3Csvg%20width%3D%2216%22%20height%3D%2216%22%20viewBox%3D%220%200%2016%2016%22%20fill%3D%22none%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%0A%3Cg%20clip-path%3D%22url(%23clip0_50_97)%22%3E%0A%3Cg%20opacity%3D%220.8%22%3E%0A%3Cg%20filter%3D%22url(%23filter0_i_50_97)%22%3E%0A%3Ccircle%20cx%3D%228%22%20cy%3D%224.74486%22%20r%3D%223.88548%22%20fill%3D%22url(%23paint0_linear_50_97)%22%2F%3E%0A%3C%2Fg%3E%0A%3Ccircle%20cx%3D%228%22%20cy%3D%224.74486%22%20r%3D%223.63548%22%20stroke%3D%22white%22%20stroke-width%3D%220.5%22%2F%3E%0A%3C%2Fg%3E%0A%3Cg%20opacity%3D%220.5%22%3E%0A%3Cg%20filter%3D%22url(%23filter1_i_50_97)%22%3E%0A%3Ccircle%20cx%3D%2211.2551%22%20cy%3D%228.00001%22%20r%3D%223.88548%22%20transform%3D%22rotate(90%2011.2551%208.00001)%22%20fill%3D%22url(%23paint1_linear_50_97)%22%2F%3E%0A%3C%2Fg%3E%0A%3Ccircle%20cx%3D%2211.2551%22%20cy%3D%228.00001%22%20r%3D%223.63548%22%20transform%3D%22rotate(90%2011.2551%208.00001)%22%20stroke%3D%22white%22%20stroke-width%3D%220.5%22%2F%3E%0A%3C%2Fg%3E%0A%3Cg%20opacity%3D%220.8%22%3E%0A%3Cg%20filter%3D%22url(%23filter2_i_50_97)%22%3E%0A%3Ccircle%20cx%3D%228%22%20cy%3D%2211.2551%22%20r%3D%223.88548%22%20fill%3D%22url(%23paint2_linear_50_97)%22%2F%3E%0A%3C%2Fg%3E%0A%3Ccircle%20cx%3D%228%22%20cy%3D%2211.2551%22%20r%3D%223.63548%22%20stroke%3D%22white%22%20stroke-width%3D%220.5%22%2F%3E%0A%3C%2Fg%3E%0A%3Cg%20opacity%3D%220.5%22%3E%0A%3Cg%20filter%3D%22url(%23filter3_i_50_97)%22%3E%0A%3Ccircle%20cx%3D%224.74485%22%20cy%3D%228.00001%22%20r%3D%223.88548%22%20transform%3D%22rotate(90%204.74485%208.00001)%22%20fill%3D%22url(%23paint3_linear_50_97)%22%2F%3E%0A%3C%2Fg%3E%0A%3Ccircle%20cx%3D%224.74485%22%20cy%3D%228.00001%22%20r%3D%223.63548%22%20transform%3D%22rotate(90%204.74485%208.00001)%22%20stroke%3D%22white%22%20stroke-width%3D%220.5%22%2F%3E%0A%3C%2Fg%3E%0A%3C%2Fg%3E%0A%3Cdefs%3E%0A%3Cfilter%20id%3D%22filter0_i_50_97%22%20x%3D%224.11452%22%20y%3D%220.859379%22%20width%3D%227.77096%22%20height%3D%228.77096%22%20filterUnits%3D%22userSpaceOnUse%22%20color-interpolation-filters%3D%22sRGB%22%3E%0A%3CfeFlood%20flood-opacity%3D%220%22%20result%3D%22BackgroundImageFix%22%2F%3E%0A%3CfeBlend%20mode%3D%22normal%22%20in%3D%22SourceGraphic%22%20in2%3D%22BackgroundImageFix%22%20result%3D%22shape%22%2F%3E%0A%3CfeColorMatrix%20in%3D%22SourceAlpha%22%20type%3D%22matrix%22%20values%3D%220%200%200%200%200%200%200%200%200%200%200%200%200%200%200%200%200%200%20127%200%22%20result%3D%22hardAlpha%22%2F%3E%0A%3CfeOffset%20dy%3D%221%22%2F%3E%0A%3CfeGaussianBlur%20stdDeviation%3D%220.5%22%2F%3E%0A%3CfeComposite%20in2%3D%22hardAlpha%22%20operator%3D%22arithmetic%22%20k2%3D%22-1%22%20k3%3D%221%22%2F%3E%0A%3CfeColorMatrix%20type%3D%22matrix%22%20values%3D%220%200%200%200%200.93448%200%200%200%200%200.93448%200%200%200%200%200.93448%200%200%200%200.25%200%22%2F%3E%0A%3CfeBlend%20mode%3D%22normal%22%20in2%3D%22shape%22%20result%3D%22effect1_innerShadow_50_97%22%2F%3E%0A%3C%2Ffilter%3E%0A%3Cfilter%20id%3D%22filter1_i_50_97%22%20x%3D%227.36967%22%20y%3D%224.11454%22%20width%3D%227.77096%22%20height%3D%228.77096%22%20filterUnits%3D%22userSpaceOnUse%22%20color-interpolation-filters%3D%22sRGB%22%3E%0A%3CfeFlood%20flood-opacity%3D%220%22%20result%3D%22BackgroundImageFix%22%2F%3E%0A%3CfeBlend%20mode%3D%22normal%22%20in%3D%22SourceGraphic%22%20in2%3D%22BackgroundImageFix%22%20result%3D%22shape%22%2F%3E%0A%3CfeColorMatrix%20in%3D%22SourceAlpha%22%20type%3D%22matrix%22%20values%3D%220%200%200%200%200%200%200%200%200%200%200%200%200%200%200%200%200%200%20127%200%22%20result%3D%22hardAlpha%22%2F%3E%0A%3CfeOffset%20dy%3D%221%22%2F%3E%0A%3CfeGaussianBlur%20stdDeviation%3D%220.5%22%2F%3E%0A%3CfeComposite%20in2%3D%22hardAlpha%22%20operator%3D%22arithmetic%22%20k2%3D%22-1%22%20k3%3D%221%22%2F%3E%0A%3CfeColorMatrix%20type%3D%22matrix%22%20values%3D%220%200%200%200%200.93448%200%200%200%200%200.93448%200%200%200%200%200.93448%200%200%200%200.25%200%22%2F%3E%0A%3CfeBlend%20mode%3D%22normal%22%20in2%3D%22shape%22%20result%3D%22effect1_innerShadow_50_97%22%2F%3E%0A%3C%2Ffilter%3E%0A%3Cfilter%20id%3D%22filter2_i_50_97%22%20x%3D%224.11452%22%20y%3D%227.36966%22%20width%3D%227.77096%22%20height%3D%228.77096%22%20filterUnits%3D%22userSpaceOnUse%22%20color-interpolation-filters%3D%22sRGB%22%3E%0A%3CfeFlood%20flood-opacity%3D%220%22%20result%3D%22BackgroundImageFix%22%2F%3E%0A%3CfeBlend%20mode%3D%22normal%22%20in%3D%22SourceGraphic%22%20in2%3D%22BackgroundImageFix%22%20result%3D%22shape%22%2F%3E%0A%3CfeColorMatrix%20in%3D%22SourceAlpha%22%20type%3D%22matrix%22%20values%3D%220%200%200%200%200%200%200%200%200%200%200%200%200%200%200%200%200%200%20127%200%22%20result%3D%22hardAlpha%22%2F%3E%0A%3CfeOffset%20dy%3D%221%22%2F%3E%0A%3CfeGaussianBlur%20stdDeviation%3D%220.5%22%2F%3E%0A%3CfeComposite%20in2%3D%22hardAlpha%22%20operator%3D%22arithmetic%22%20k2%3D%22-1%22%20k3%3D%221%22%2F%3E%0A%3CfeColorMatrix%20type%3D%22matrix%22%20values%3D%220%200%200%200%200.93448%200%200%200%200%200.93448%200%200%200%200%200.93448%200%200%200%200.25%200%22%2F%3E%0A%3CfeBlend%20mode%3D%22normal%22%20in2%3D%22shape%22%20result%3D%22effect1_innerShadow_50_97%22%2F%3E%0A%3C%2Ffilter%3E%0A%3Cfilter%20id%3D%22filter3_i_50_97%22%20x%3D%220.859375%22%20y%3D%224.11454%22%20width%3D%227.77096%22%20height%3D%228.77096%22%20filterUnits%3D%22userSpaceOnUse%22%20color-interpolation-filters%3D%22sRGB%22%3E%0A%3CfeFlood%20flood-opacity%3D%220%22%20result%3D%22BackgroundImageFix%22%2F%3E%0A%3CfeBlend%20mode%3D%22normal%22%20in%3D%22SourceGraphic%22%20in2%3D%22BackgroundImageFix%22%20result%3D%22shape%22%2F%3E%0A%3CfeColorMatrix%20in%3D%22SourceAlpha%22%20type%3D%22matrix%22%20values%3D%220%200%200%200%200%200%200%200%200%200%200%200%200%200%200%200%200%200%20127%200%22%20result%3D%22hardAlpha%22%2F%3E%0A%3CfeOffset%20dy%3D%221%22%2F%3E%0A%3CfeGaussianBlur%20stdDeviation%3D%220.5%22%2F%3E%0A%3CfeComposite%20in2%3D%22hardAlpha%22%20operator%3D%22arithmetic%22%20k2%3D%22-1%22%20k3%3D%221%22%2F%3E%0A%3CfeColorMatrix%20type%3D%22matrix%22%20values%3D%220%200%200%200%200.93448%200%200%200%200%200.93448%200%200%200%200%200.93448%200%200%200%200.25%200%22%2F%3E%0A%3CfeBlend%20mode%3D%22normal%22%20in2%3D%22shape%22%20result%3D%22effect1_innerShadow_50_97%22%2F%3E%0A%3C%2Ffilter%3E%0A%3ClinearGradient%20id%3D%22paint0_linear_50_97%22%20x1%3D%228%22%20y1%3D%220.859379%22%20x2%3D%228%22%20y2%3D%228.37413%22%20gradientUnits%3D%22userSpaceOnUse%22%3E%0A%3Cstop%20stop-color%3D%22%23F886B7%22%2F%3E%0A%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23EE569F%22%2F%3E%0A%3C%2FlinearGradient%3E%0A%3ClinearGradient%20id%3D%22paint1_linear_50_97%22%20x1%3D%2211.2552%22%20y1%3D%224.11454%22%20x2%3D%2211.2552%22%20y2%3D%2211.6293%22%20gradientUnits%3D%22userSpaceOnUse%22%3E%0A%3Cstop%20stop-color%3D%22%23F886B7%22%2F%3E%0A%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23EE569F%22%2F%3E%0A%3C%2FlinearGradient%3E%0A%3ClinearGradient%20id%3D%22paint2_linear_50_97%22%20x1%3D%228%22%20y1%3D%227.36966%22%20x2%3D%228%22%20y2%3D%2214.8844%22%20gradientUnits%3D%22userSpaceOnUse%22%3E%0A%3Cstop%20stop-color%3D%22%23F886B7%22%2F%3E%0A%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23EE569F%22%2F%3E%0A%3C%2FlinearGradient%3E%0A%3ClinearGradient%20id%3D%22paint3_linear_50_97%22%20x1%3D%224.74486%22%20y1%3D%224.11454%22%20x2%3D%224.74486%22%20y2%3D%2211.6293%22%20gradientUnits%3D%22userSpaceOnUse%22%3E%0A%3Cstop%20stop-color%3D%22%23F886B7%22%2F%3E%0A%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23EE569F%22%2F%3E%0A%3C%2FlinearGradient%3E%0A%3CclipPath%20id%3D%22clip0_50_97%22%3E%0A%3Crect%20width%3D%2216%22%20height%3D%2216%22%20fill%3D%22white%22%2F%3E%0A%3C%2FclipPath%3E%0A%3C%2Fdefs%3E%0A%3C%2Fsvg%3E");
   --codex-subagent-avatar-1: url("data:image/svg+xml,%3Csvg%20width%3D%2216%22%20height%3D%2216%22%20viewBox%3D%220%200%2016%2016%22%20fill%3D%22none%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%0A%3Cg%20opacity%3D%220.7%22%20filter%3D%22url(%23filter0_i_50_87)%22%3E%0A%3Ccircle%20cx%3D%224.64551%22%20cy%3D%224.64551%22%20r%3D%223.3545%22%20fill%3D%22url(%23paint0_linear_50_87)%22%2F%3E%0A%3C%2Fg%3E%0A%3Cg%20filter%3D%22url(%23filter1_i_50_87)%22%3E%0A%3Ccircle%20cx%3D%224.64551%22%20cy%3D%2211.3545%22%20r%3D%223.3545%22%20fill%3D%22url(%23paint1_linear_50_87)%22%2F%3E%0A%3C%2Fg%3E%0A%3Cg%20filter%3D%22url(%23filter2_i_50_87)%22%3E%0A%3Ccircle%20cx%3D%2211.3545%22%20cy%3D%224.64551%22%20r%3D%223.3545%22%20fill%3D%22url(%23paint2_linear_50_87)%22%2F%3E%0A%3C%2Fg%3E%0A%3Cg%20opacity%3D%220.7%22%20filter%3D%22url(%23filter3_i_50_87)%22%3E%0A%3Ccircle%20cx%3D%2211.3545%22%20cy%3D%2211.3545%22%20r%3D%223.3545%22%20fill%3D%22url(%23paint3_linear_50_87)%22%2F%3E%0A%3C%2Fg%3E%0A%3Ccircle%20cx%3D%224.64551%22%20cy%3D%224.6455%22%20r%3D%221.67725%22%20stroke%3D%22white%22%20stroke-width%3D%220.5%22%2F%3E%0A%3Ccircle%20opacity%3D%220.8%22%20cx%3D%224.64551%22%20cy%3D%2211.3545%22%20r%3D%221.67725%22%20stroke%3D%22white%22%20stroke-width%3D%220.5%22%2F%3E%0A%3Ccircle%20opacity%3D%220.8%22%20cx%3D%2211.3545%22%20cy%3D%224.6455%22%20r%3D%221.67725%22%20stroke%3D%22white%22%20stroke-width%3D%220.5%22%2F%3E%0A%3Ccircle%20cx%3D%2211.3545%22%20cy%3D%2211.3545%22%20r%3D%221.67725%22%20stroke%3D%22white%22%20stroke-width%3D%220.5%22%2F%3E%0A%3Crect%20x%3D%224.1663%22%20y%3D%224.16629%22%20width%3D%227.66741%22%20height%3D%227.66741%22%20rx%3D%221%22%20stroke%3D%22white%22%20stroke-opacity%3D%220.8%22%20stroke-width%3D%220.5%22%2F%3E%0A%3Cdefs%3E%0A%3Cfilter%20id%3D%22filter0_i_50_87%22%20x%3D%221.29102%22%20y%3D%221.29101%22%20width%3D%228.70899%22%20height%3D%227.70899%22%20filterUnits%3D%22userSpaceOnUse%22%20color-interpolation-filters%3D%22sRGB%22%3E%0A%3CfeFlood%20flood-opacity%3D%220%22%20result%3D%22BackgroundImageFix%22%2F%3E%0A%3CfeBlend%20mode%3D%22normal%22%20in%3D%22SourceGraphic%22%20in2%3D%22BackgroundImageFix%22%20result%3D%22shape%22%2F%3E%0A%3CfeColorMatrix%20in%3D%22SourceAlpha%22%20type%3D%22matrix%22%20values%3D%220%200%200%200%200%200%200%200%200%200%200%200%200%200%200%200%200%200%20127%200%22%20result%3D%22hardAlpha%22%2F%3E%0A%3CfeOffset%20dx%3D%222%22%20dy%3D%221%22%2F%3E%0A%3CfeGaussianBlur%20stdDeviation%3D%221.5%22%2F%3E%0A%3CfeComposite%20in2%3D%22hardAlpha%22%20operator%3D%22arithmetic%22%20k2%3D%22-1%22%20k3%3D%221%22%2F%3E%0A%3CfeColorMatrix%20type%3D%22matrix%22%20values%3D%220%200%200%200%201%200%200%200%200%200.987484%200%200%200%200%200.985564%200%200%200%200.25%200%22%2F%3E%0A%3CfeBlend%20mode%3D%22normal%22%20in2%3D%22shape%22%20result%3D%22effect1_innerShadow_50_87%22%2F%3E%0A%3C%2Ffilter%3E%0A%3Cfilter%20id%3D%22filter1_i_50_87%22%20x%3D%221.29102%22%20y%3D%228%22%20width%3D%228.70899%22%20height%3D%227.70899%22%20filterUnits%3D%22userSpaceOnUse%22%20color-interpolation-filters%3D%22sRGB%22%3E%0A%3CfeFlood%20flood-opacity%3D%220%22%20result%3D%22BackgroundImageFix%22%2F%3E%0A%3CfeBlend%20mode%3D%22normal%22%20in%3D%22SourceGraphic%22%20in2%3D%22BackgroundImageFix%22%20result%3D%22shape%22%2F%3E%0A%3CfeColorMatrix%20in%3D%22SourceAlpha%22%20type%3D%22matrix%22%20values%3D%220%200%200%200%200%200%200%200%200%200%200%200%200%200%200%200%200%200%20127%200%22%20result%3D%22hardAlpha%22%2F%3E%0A%3CfeOffset%20dx%3D%222%22%20dy%3D%221%22%2F%3E%0A%3CfeGaussianBlur%20stdDeviation%3D%221.5%22%2F%3E%0A%3CfeComposite%20in2%3D%22hardAlpha%22%20operator%3D%22arithmetic%22%20k2%3D%22-1%22%20k3%3D%221%22%2F%3E%0A%3CfeColorMatrix%20type%3D%22matrix%22%20values%3D%220%200%200%200%201%200%200%200%200%200.987484%200%200%200%200%200.985564%200%200%200%200.25%200%22%2F%3E%0A%3CfeBlend%20mode%3D%22normal%22%20in2%3D%22shape%22%20result%3D%22effect1_innerShadow_50_87%22%2F%3E%0A%3C%2Ffilter%3E%0A%3Cfilter%20id%3D%22filter2_i_50_87%22%20x%3D%227.99999%22%20y%3D%221.29101%22%20width%3D%228.70899%22%20height%3D%227.70899%22%20filterUnits%3D%22userSpaceOnUse%22%20color-interpolation-filters%3D%22sRGB%22%3E%0A%3CfeFlood%20flood-opacity%3D%220%22%20result%3D%22BackgroundImageFix%22%2F%3E%0A%3CfeBlend%20mode%3D%22normal%22%20in%3D%22SourceGraphic%22%20in2%3D%22BackgroundImageFix%22%20result%3D%22shape%22%2F%3E%0A%3CfeColorMatrix%20in%3D%22SourceAlpha%22%20type%3D%22matrix%22%20values%3D%220%200%200%200%200%200%200%200%200%200%200%200%200%200%200%200%200%200%20127%200%22%20result%3D%22hardAlpha%22%2F%3E%0A%3CfeOffset%20dx%3D%222%22%20dy%3D%221%22%2F%3E%0A%3CfeGaussianBlur%20stdDeviation%3D%221.5%22%2F%3E%0A%3CfeComposite%20in2%3D%22hardAlpha%22%20operator%3D%22arithmetic%22%20k2%3D%22-1%22%20k3%3D%221%22%2F%3E%0A%3CfeColorMatrix%20type%3D%22matrix%22%20values%3D%220%200%200%200%201%200%200%200%200%200.987484%200%200%200%200%200.985564%200%200%200%200.25%200%22%2F%3E%0A%3CfeBlend%20mode%3D%22normal%22%20in2%3D%22shape%22%20result%3D%22effect1_innerShadow_50_87%22%2F%3E%0A%3C%2Ffilter%3E%0A%3Cfilter%20id%3D%22filter3_i_50_87%22%20x%3D%227.99999%22%20y%3D%228%22%20width%3D%228.70899%22%20height%3D%227.70899%22%20filterUnits%3D%22userSpaceOnUse%22%20color-interpolation-filters%3D%22sRGB%22%3E%0A%3CfeFlood%20flood-opacity%3D%220%22%20result%3D%22BackgroundImageFix%22%2F%3E%0A%3CfeBlend%20mode%3D%22normal%22%20in%3D%22SourceGraphic%22%20in2%3D%22BackgroundImageFix%22%20result%3D%22shape%22%2F%3E%0A%3CfeColorMatrix%20in%3D%22SourceAlpha%22%20type%3D%22matrix%22%20values%3D%220%200%200%200%200%200%200%200%200%200%200%200%200%200%200%200%200%200%20127%200%22%20result%3D%22hardAlpha%22%2F%3E%0A%3CfeOffset%20dx%3D%222%22%20dy%3D%221%22%2F%3E%0A%3CfeGaussianBlur%20stdDeviation%3D%221.5%22%2F%3E%0A%3CfeComposite%20in2%3D%22hardAlpha%22%20operator%3D%22arithmetic%22%20k2%3D%22-1%22%20k3%3D%221%22%2F%3E%0A%3CfeColorMatrix%20type%3D%22matrix%22%20values%3D%220%200%200%200%201%200%200%200%200%200.987484%200%200%200%200%200.985564%200%200%200%200.25%200%22%2F%3E%0A%3CfeBlend%20mode%3D%22normal%22%20in2%3D%22shape%22%20result%3D%22effect1_innerShadow_50_87%22%2F%3E%0A%3C%2Ffilter%3E%0A%3ClinearGradient%20id%3D%22paint0_linear_50_87%22%20x1%3D%224.64551%22%20y1%3D%221.29101%22%20x2%3D%224.64551%22%20y2%3D%227.77881%22%20gradientUnits%3D%22userSpaceOnUse%22%3E%0A%3Cstop%20stop-color%3D%22%23FF6C6F%22%2F%3E%0A%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23FA6062%22%2F%3E%0A%3C%2FlinearGradient%3E%0A%3ClinearGradient%20id%3D%22paint1_linear_50_87%22%20x1%3D%224.64551%22%20y1%3D%228%22%20x2%3D%224.64551%22%20y2%3D%2214.4878%22%20gradientUnits%3D%22userSpaceOnUse%22%3E%0A%3Cstop%20stop-color%3D%22%23FF6C6F%22%2F%3E%0A%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23FA6062%22%2F%3E%0A%3C%2FlinearGradient%3E%0A%3ClinearGradient%20id%3D%22paint2_linear_50_87%22%20x1%3D%2211.3545%22%20y1%3D%221.29101%22%20x2%3D%2211.3545%22%20y2%3D%227.77881%22%20gradientUnits%3D%22userSpaceOnUse%22%3E%0A%3Cstop%20stop-color%3D%22%23FF6C6F%22%2F%3E%0A%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23FA6062%22%2F%3E%0A%3C%2FlinearGradient%3E%0A%3ClinearGradient%20id%3D%22paint3_linear_50_87%22%20x1%3D%2211.3545%22%20y1%3D%228%22%20x2%3D%2211.3545%22%20y2%3D%2214.4878%22%20gradientUnits%3D%22userSpaceOnUse%22%3E%0A%3Cstop%20stop-color%3D%22%23FF6C6F%22%2F%3E%0A%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23FA6062%22%2F%3E%0A%3C%2FlinearGradient%3E%0A%3C%2Fdefs%3E%0A%3C%2Fsvg%3E");
   --codex-subagent-avatar-2: url("data:image/svg+xml,%3Csvg%20width%3D%2216%22%20height%3D%2216%22%20viewBox%3D%220%200%2016%2016%22%20fill%3D%22none%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%0A%3Cg%20clip-path%3D%22url(%23clip0_50_136)%22%3E%0A%3Cpath%20opacity%3D%220.6%22%20d%3D%22M7.00314%2014.9285C7.5498%2015.0071%207.99979%2014.5521%207.99979%2013.9998V8H2C1.44772%208%200.992659%208.44999%201.07129%208.99665C1.28531%2010.4846%201.97469%2011.8741%203.05019%2012.9496C4.12569%2014.0251%205.51514%2014.7145%207.00314%2014.9285Z%22%20fill%3D%22url(%23paint0_linear_50_136)%22%20stroke%3D%22white%22%20stroke-width%3D%220.5%22%2F%3E%0A%3Cpath%20d%3D%22M7.99979%2012.3666V8H3.63316C3.63316%209.1581%204.09322%2010.2688%204.91212%2011.0877C5.73102%2011.9066%206.84169%2012.3666%207.99979%2012.3666Z%22%20fill%3D%22url(%23paint1_linear_50_136)%22%20stroke%3D%22white%22%20stroke-width%3D%220.5%22%2F%3E%0A%3Cpath%20opacity%3D%220.6%22%20d%3D%22M8.99686%201.0715C8.4502%200.992869%208.00021%201.44793%208.00021%202.00021L8.00021%208L14%208C14.5523%208%2015.0073%207.55001%2014.9287%207.00335C14.7147%205.51536%2014.0253%204.12591%2012.9498%203.0504C11.8743%201.9749%2010.4849%201.28552%208.99686%201.0715Z%22%20fill%3D%22url(%23paint2_linear_50_136)%22%20stroke%3D%22white%22%20stroke-width%3D%220.5%22%2F%3E%0A%3Cpath%20d%3D%22M8.00021%203.63337L8.00021%208L12.3668%208C12.3668%206.8419%2011.9068%205.73123%2011.0879%204.91233C10.269%204.09343%209.15831%203.63337%208.00021%203.63337Z%22%20fill%3D%22url(%23paint3_linear_50_136)%22%20stroke%3D%22white%22%20stroke-width%3D%220.5%22%2F%3E%0A%3Cpath%20opacity%3D%220.6%22%20d%3D%22M2.41888%207.50046C2.39428%207.7755%202.62045%207.99984%202.8966%207.99984L7.99979%207.99984L7.99979%202.89665C7.99979%202.62051%207.77545%202.39433%207.5004%202.41893C6.19743%202.53548%204.97018%203.10534%204.03773%204.03779C3.10529%204.97023%202.53542%206.19748%202.41888%207.50046Z%22%20fill%3D%22url(%23paint4_linear_50_136)%22%20stroke%3D%22white%22%20stroke-width%3D%220.5%22%2F%3E%0A%3Cpath%20opacity%3D%220.6%22%20d%3D%22M13.7524%208.49959C13.7763%208.22448%2013.5502%208.00016%2013.274%208.00016L7.99979%208.00016L7.99979%2013.2744C7.99979%2013.5505%208.2241%2013.7767%208.49921%2013.7528C9.84762%2013.6358%2011.1183%2013.0477%2012.0828%2012.0832C13.0473%2011.1186%2013.6354%209.848%2013.7524%208.49959Z%22%20fill%3D%22url(%23paint5_linear_50_136)%22%20stroke%3D%22white%22%20stroke-width%3D%220.5%22%2F%3E%0A%3C%2Fg%3E%0A%3Cdefs%3E%0A%3ClinearGradient%20id%3D%22paint0_linear_50_136%22%20x1%3D%222.42183%22%20y1%3D%228.98434%22%20x2%3D%227.01545%22%20y2%3D%2214.3436%22%20gradientUnits%3D%22userSpaceOnUse%22%3E%0A%3Cstop%20stop-color%3D%22%2375D9E9%22%2F%3E%0A%3Cstop%20offset%3D%221%22%20stop-color%3D%22%231895AA%22%2F%3E%0A%3C%2FlinearGradient%3E%0A%3ClinearGradient%20id%3D%22paint1_linear_50_136%22%20x1%3D%224.52013%22%20y1%3D%228.61406%22%20x2%3D%227.38573%22%20y2%3D%2211.9573%22%20gradientUnits%3D%22userSpaceOnUse%22%3E%0A%3Cstop%20stop-color%3D%22%2375D9E9%22%2F%3E%0A%3Cstop%20offset%3D%221%22%20stop-color%3D%22%231895AA%22%2F%3E%0A%3C%2FlinearGradient%3E%0A%3ClinearGradient%20id%3D%22paint2_linear_50_136%22%20x1%3D%2213.5782%22%20y1%3D%227.01566%22%20x2%3D%228.98455%22%20y2%3D%221.65644%22%20gradientUnits%3D%22userSpaceOnUse%22%3E%0A%3Cstop%20stop-color%3D%22%2375D9E9%22%2F%3E%0A%3Cstop%20offset%3D%221%22%20stop-color%3D%22%231895AA%22%2F%3E%0A%3C%2FlinearGradient%3E%0A%3ClinearGradient%20id%3D%22paint3_linear_50_136%22%20x1%3D%2211.4799%22%20y1%3D%227.38595%22%20x2%3D%228.61427%22%20y2%3D%224.04275%22%20gradientUnits%3D%22userSpaceOnUse%22%3E%0A%3Cstop%20stop-color%3D%22%2375D9E9%22%2F%3E%0A%3Cstop%20offset%3D%221%22%20stop-color%3D%22%231895AA%22%2F%3E%0A%3C%2FlinearGradient%3E%0A%3ClinearGradient%20id%3D%22paint4_linear_50_136%22%20x1%3D%227.21184%22%20y1%3D%223.5348%22%20x2%3D%222.9219%22%20y2%3D%227.21189%22%20gradientUnits%3D%22userSpaceOnUse%22%3E%0A%3Cstop%20stop-color%3D%22%2375D9E9%22%2F%3E%0A%3Cstop%20offset%3D%221%22%20stop-color%3D%22%231895AA%22%2F%3E%0A%3C%2FlinearGradient%3E%0A%3ClinearGradient%20id%3D%22paint5_linear_50_136%22%20x1%3D%228.81179%22%20y1%3D%2212.6015%22%20x2%3D%2213.2327%22%20y2%3D%228.81217%22%20gradientUnits%3D%22userSpaceOnUse%22%3E%0A%3Cstop%20stop-color%3D%22%2375D9E9%22%2F%3E%0A%3Cstop%20offset%3D%221%22%20stop-color%3D%22%231895AA%22%2F%3E%0A%3C%2FlinearGradient%3E%0A%3CclipPath%20id%3D%22clip0_50_136%22%3E%0A%3Crect%20width%3D%2216%22%20height%3D%2216%22%20fill%3D%22white%22%2F%3E%0A%3C%2FclipPath%3E%0A%3C%2Fdefs%3E%0A%3C%2Fsvg%3E");
@@ -692,21 +694,156 @@ div.border-b:has(> div > [data-native-chat-turn-status]) [data-native-chat-turn-
   ) !important;
 }
 
-/* Reasoning rows in Official Codex `app.asar` have NO leading brain icon;
+@keyframes codex-row-mask-shimmer {
+  0%,
+  18% {
+    -webkit-mask-position: 100% 50%;
+    mask-position: 100% 50%;
+  }
+  82%,
+  100% {
+    -webkit-mask-position: 0% 50%;
+    mask-position: 0% 50%;
+  }
+}
+
+/* Full-row left-to-right sweep shimmer on active tool-run & awaiting-input rows
+ * (replaces Orca's partial half-line `animate-pulse` on only the first `<span>`) */
+button.group\/tool-run[data-native-chat-tool-run-state="live"],
+[data-native-chat-ask-state="awaiting"] {
+  align-items: center !important;
+  white-space: nowrap !important;
+  overflow: hidden !important;
+  --agent-activity-summary-color: #ffffffd9;
+  color: #ffffffd9 !important;
+  -webkit-mask-image: linear-gradient(
+    90deg,
+    rgb(0 0 0 / 0.45) 0%,
+    rgb(0 0 0 / 0.45) 38%,
+    rgb(0 0 0 / 1) 50%,
+    rgb(0 0 0 / 0.45) 62%,
+    rgb(0 0 0 / 0.45) 100%
+  ) !important;
+  mask-image: linear-gradient(
+    90deg,
+    rgb(0 0 0 / 0.45) 0%,
+    rgb(0 0 0 / 0.45) 38%,
+    rgb(0 0 0 / 1) 50%,
+    rgb(0 0 0 / 0.45) 62%,
+    rgb(0 0 0 / 0.45) 100%
+  ) !important;
+  -webkit-mask-size: 240% 100% !important;
+  mask-size: 240% 100% !important;
+  -webkit-mask-repeat: repeat-x !important;
+  mask-repeat: repeat-x !important;
+  animation: codex-row-mask-shimmer 2.4s ease-in-out infinite !important;
+}
+
+:root:not(.dark) button.group\/tool-run[data-native-chat-tool-run-state="live"]:not([data-native-chat-scheme="dark"] *),
+:root:not(.dark) [data-native-chat-ask-state="awaiting"]:not([data-native-chat-scheme="dark"] *) {
+  --agent-activity-summary-color: var(--color-codex-description);
+  color: var(--color-codex-description) !important;
+  -webkit-mask-image: linear-gradient(
+    90deg,
+    rgb(0 0 0 / 1) 0%,
+    rgb(0 0 0 / 1) 38%,
+    rgb(0 0 0 / 0.2) 50%,
+    rgb(0 0 0 / 1) 62%,
+    rgb(0 0 0 / 1) 100%
+  ) !important;
+  mask-image: linear-gradient(
+    90deg,
+    rgb(0 0 0 / 1) 0%,
+    rgb(0 0 0 / 1) 38%,
+    rgb(0 0 0 / 0.2) 50%,
+    rgb(0 0 0 / 1) 62%,
+    rgb(0 0 0 / 1) 100%
+  ) !important;
+}
+
+button.group\/tool-run[data-native-chat-tool-run-state="live"] > span.animate-pulse,
+[data-native-chat-ask-state="awaiting"] > span.animate-pulse {
+  animation: none !important;
+  max-width: 72% !important;
+  flex: 0 0 auto !important;
+  display: inline-block !important;
+  white-space: nowrap !important;
+  overflow: hidden !important;
+  text-overflow: ellipsis !important;
+  color: inherit !important;
+}
+
+button.group\/tool-run[data-native-chat-tool-run-state="live"] *:not(.text-destructive) {
+  color: inherit !important;
+}
+
+[data-row-offscreen] :is(button.group\/tool-run[data-native-chat-tool-run-state="live"], [data-native-chat-ask-state="awaiting"]),
+[data-animation-offscreen] :is(button.group\/tool-run[data-native-chat-tool-run-state="live"], [data-native-chat-ask-state="awaiting"]) {
+  animation-play-state: paused !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  button.group\/tool-run[data-native-chat-tool-run-state="live"],
+  [data-native-chat-ask-state="awaiting"] {
+    animation: none !important;
+    -webkit-mask-image: none !important;
+    mask-image: none !important;
+  }
+}
+
+/* Reasoning rows (`button.group/reasoning`) use verbatim Official Codex `ish6` (`brain-light-16`)
+ * so the `16px` icon + `6px` gap (`22px`) aligns flush with expanded `pl-5.5` (`22px`) prose;
  * Activity summary rows (`079b90702710.css` `.summary-lK7Lpm` + `152406` `BI7J` + `o6bI`):
  * - `--agent-activity-summary-color: color-mix(in oklab, var(--color-text) 60%, transparent)`
  * - `inline-flex min-w-0 gap-1.5 items-center` (`6px` gap) + `16px` `text-text/60` icon */
-button.group\/reasoning > svg:first-of-type,
-button.group\/reasoning > span:has(> svg.lucide-brain),
 div.group\/reasoning:not([data-native-chat-turn-activity]) > svg:first-of-type,
 div.group\/reasoning:not([data-native-chat-turn-activity]) > span:has(> svg.lucide-brain) {
   display: none !important;
 }
 
+button.group\/reasoning > span:has(> svg.lucide-brain) {
+  width: 16px !important;
+  height: 16px !important;
+  color: inherit !important;
+  background-color: currentColor !important;
+  -webkit-mask-repeat: no-repeat;
+  mask-repeat: no-repeat;
+  -webkit-mask-size: contain;
+  mask-size: contain;
+  -webkit-mask-position: center;
+  mask-position: center;
+  -webkit-mask-image: var(--codex-icon-brain);
+  mask-image: var(--codex-icon-brain);
+}
+
+button.group\/reasoning > span > svg.lucide-brain {
+  display: none !important;
+}
+
+/* When a CLI provides duration (`思考了 Xs`), Orca emits `<span class="sr-only">推理: </span>`;
+ * when a CLI omits timestamps/state, Orca omits `.sr-only` and outputs bare `推理` — display `思考过程` instead */
+button.group\/reasoning:not(:has(> span.sr-only)) > span.truncate {
+  font-size: 0 !important;
+  line-height: 0 !important;
+}
+
+button.group\/reasoning:not(:has(> span.sr-only)) > span.truncate::before {
+  content: "思考过程";
+  font-size: var(--codex-chat-font-size);
+  line-height: calc(var(--spacing) * 5.5);
+}
+
+body:has([aria-label="Settings"], [aria-label="New tab"], [aria-label="Minimize"])
+  button.group\/reasoning:not(:has(> span.sr-only)) > span.truncate::before {
+  content: "Thinking process";
+}
+
 button.group\/reasoning,
 div.group\/reasoning:not([data-native-chat-turn-activity]),
 button.group\/tool-run,
-button.group\/tool-line {
+button.group\/tool-line,
+:is([data-native-chat-root], .native-chat-appearance, [data-native-chat-subagent-sheet])
+  div.my-1.min-w-0 > div.flex.min-w-0.items-center.gap-2 > button:has(> span:first-child > svg:is(.lucide-file-pen, .lucide-file-plus-corner, .lucide-file-minus-corner)) {
   --agent-activity-summary-color: color-mix(in oklab, var(--color-text) 60%, transparent);
   width: fit-content !important;
   max-width: 100% !important;
@@ -718,6 +855,7 @@ button.group\/tool-line {
   font-size: var(--codex-chat-font-size) !important;
   line-height: calc(var(--spacing) * 5.5) !important;
   color: var(--agent-activity-summary-color) !important;
+  background-color: transparent !important;
 }
 
 button.group\/reasoning > span:not(.sr-only),
@@ -735,9 +873,12 @@ button.group\/reasoning > svg:last-of-type {
 
 button.group\/reasoning:hover,
 button.group\/tool-run:hover,
-button.group\/tool-line:hover {
+button.group\/tool-line:hover,
+:is([data-native-chat-root], .native-chat-appearance, [data-native-chat-subagent-sheet])
+  div.my-1.min-w-0 > div.flex.min-w-0.items-center.gap-2 > button:has(> span:first-child > svg:is(.lucide-file-pen, .lucide-file-plus-corner, .lucide-file-minus-corner)):hover {
   --agent-activity-summary-color: var(--color-text);
   color: var(--color-text) !important;
+  background-color: transparent !important;
 }
 
 /* Keep expanded reasoning trace prose subtly muted like Official Codex */
@@ -747,14 +888,18 @@ div:has(> button.group\/reasoning) .native-chat-markdown li {
   color: var(--color-text-secondary) !important;
 }
 
-/* Bind Orca's tool-run & tool-line icon slots directly to verbatim Official Codex 16px SVGs (`BI7J` `text-text/60`) */
+/* Bind Orca's tool-run, tool-line & standalone file-change (`VI`) icon slots directly to verbatim Official Codex 16px SVGs */
 button.group\/tool-run > span:first-child:has(> span > svg.lucide),
-button.group\/tool-line > span:first-child:has(> svg.lucide) {
+button.group\/tool-line > span:first-child:has(> svg.lucide),
+:is([data-native-chat-root], .native-chat-appearance, [data-native-chat-subagent-sheet])
+  div.my-1.min-w-0 > div.flex.min-w-0.items-center.gap-2 > button > span:first-child:has(> svg:is(.lucide-file-pen, .lucide-file-plus-corner, .lucide-file-minus-corner)) {
   color: inherit !important;
 }
 
 button.group\/tool-run > span:first-child > span:has(> svg.lucide),
-button.group\/tool-line > span:first-child:has(> svg.lucide) {
+button.group\/tool-line > span:first-child:has(> svg.lucide),
+:is([data-native-chat-root], .native-chat-appearance, [data-native-chat-subagent-sheet])
+  div.my-1.min-w-0 > div.flex.min-w-0.items-center.gap-2 > button > span:first-child:has(> svg:is(.lucide-file-pen, .lucide-file-plus-corner, .lucide-file-minus-corner)) {
   width: 16px !important;
   height: 16px !important;
   color: inherit !important;
@@ -770,7 +915,9 @@ button.group\/tool-line > span:first-child:has(> svg.lucide) {
 }
 
 button.group\/tool-run > span:first-child > span > svg.lucide,
-button.group\/tool-line > span:first-child > svg.lucide {
+button.group\/tool-line > span:first-child > svg.lucide,
+:is([data-native-chat-root], .native-chat-appearance, [data-native-chat-subagent-sheet])
+  div.my-1.min-w-0 > div.flex.min-w-0.items-center.gap-2 > button > span:first-child > svg:is(.lucide-file-pen, .lucide-file-plus-corner, .lucide-file-minus-corner) {
   display: none !important;
 }
 
@@ -784,9 +931,14 @@ button.group\/tool-line > span:first-child > svg.lucide {
   mask-image: var(--codex-icon-read);
 }
 
-:is(button.group\/tool-run > span:first-child > span, button.group\/tool-line > span:first-child):has(> svg:is(.lucide-file, .lucide-file-text, .lucide-wrench)) {
+:is(button.group\/tool-run > span:first-child > span, button.group\/tool-line > span:first-child):has(> svg:is(.lucide-file, .lucide-file-text)) {
   -webkit-mask-image: var(--codex-icon-document);
   mask-image: var(--codex-icon-document);
+}
+
+:is(button.group\/tool-run > span:first-child > span, button.group\/tool-line > span:first-child):has(> svg.lucide-wrench) {
+  -webkit-mask-image: var(--codex-icon-wrench);
+  mask-image: var(--codex-icon-wrench);
 }
 
 :is(button.group\/tool-run > span:first-child > span, button.group\/tool-line > span:first-child):has(> svg.lucide-search) {
@@ -799,7 +951,12 @@ button.group\/tool-line > span:first-child > svg.lucide {
   mask-image: var(--codex-icon-folder);
 }
 
-:is(button.group\/tool-run > span:first-child > span, button.group\/tool-line > span:first-child):has(> svg.lucide-pencil) {
+:is(
+  button.group\/tool-run > span:first-child > span,
+  button.group\/tool-line > span:first-child,
+  :is([data-native-chat-root], .native-chat-appearance, [data-native-chat-subagent-sheet])
+    div.my-1.min-w-0 > div.flex.min-w-0.items-center.gap-2 > button > span:first-child
+):has(> svg:is(.lucide-pencil, .lucide-file-pen, .lucide-file-plus-corner, .lucide-file-minus-corner)) {
   -webkit-mask-image: var(--codex-icon-pencil);
   mask-image: var(--codex-icon-pencil);
 }
@@ -839,11 +996,19 @@ button.group\/tool-line > span:first-child > svg.lucide {
   mask-image: var(--codex-icon-image);
 }
 
+/* Keep unrecognized tool names (`write_file`, `update_steps`) intact instead of shrinking to `write...` next to long JSON args */
+button.group\/tool-line > span:nth-child(2):not(.sr-only) {
+  flex-shrink: 0 !important;
+  max-width: 45% !important;
+}
+
 button.group\/tool-run:hover > span.min-w-0 {
   color: var(--color-text) !important;
 }
 
-button.group\/tool-line:not(:hover):not([aria-expanded="true"]) > span.ml-auto > svg:last-child {
+button.group\/tool-line:not(:hover):not([aria-expanded="true"]) > span.ml-auto > svg:last-child,
+:is([data-native-chat-root], .native-chat-appearance, [data-native-chat-subagent-sheet])
+  div.my-1.min-w-0 > div.flex.min-w-0.items-center.gap-2 > button:not(:hover):not([aria-expanded="true"]) > svg.lucide-chevron-right:last-child {
   opacity: 0 !important;
 }
 
@@ -1681,9 +1846,38 @@ pre[data-native-chat-code-content]:not([data-native-chat-code-block] *):not(.gro
   display: none !important;
 }
 
-.group\/chat-card:has(> div.space-y-1) > div:first-child > span:last-child:not(:nth-child(2)) {
+.group\/chat-card:has(> div.space-y-1) > div:first-child:has(> span:nth-child(4)) {
+  grid-template-columns: calc(var(--spacing) * 10) minmax(0, 1fr) auto auto !important;
+}
+
+.group\/chat-card:has(> div.space-y-1) > div:first-child > span:nth-child(3) {
   grid-column: 3;
   grid-row: 1 / span 2;
+  align-self: center;
+  white-space: nowrap;
+}
+
+.group\/chat-card:has(> div.space-y-1) > div:first-child > span:nth-child(4) {
+  grid-column: 4;
+  grid-row: 1 / span 2;
+  align-self: center;
+  margin-left: 0 !important;
+}
+
+.group\/chat-card:has(> div.space-y-1) > div:first-child > span:nth-child(n+3):not(.ml-auto) {
+  display: inline-flex !important;
+  align-items: center !important;
+  height: calc(var(--spacing) * 6) !important;
+  padding: 0 calc(var(--spacing) * 2) !important;
+  border-radius: var(--radius-md) !important;
+  corner-shape: var(--codex-corner-shape);
+  border: 1px solid var(--color-border) !important;
+  background-color: var(--color-background-secondary-soft-alpha) !important;
+  color: var(--color-text-secondary) !important;
+  font-size: var(--text-xs, 12px) !important;
+  font-weight: var(--font-weight-medium) !important;
+  line-height: 1 !important;
+  white-space: nowrap !important;
 }
 
 /* `flex flex-col border-t border-default` — single top divider under header, NO borders between rows */
@@ -1770,8 +1964,49 @@ pre[data-native-chat-code-content]:not([data-native-chat-code-block] *):not(.gro
   color: var(--color-text) !important;
 }
 
-.group\/chat-card > div.space-y-1 > div > div > div.pl-2 {
-  padding: 0 calc(var(--spacing) * 3) calc(var(--spacing) * 2.5) !important;
+.group\/chat-card > div.space-y-1 > div > button[aria-expanded="true"] {
+  background-color: color-mix(in oklab, var(--color-surface) 92%, transparent) !important;
+}
+
+/* Expanded per-edit `QG -> VI` drawer inside `.group/chat-card` (`div.space-y-1 > div > Collapsible > CollapsibleContent > div.pl-2`) */
+.group\/chat-card > div.space-y-1 div[data-slot="collapsible-content"] > div.pl-2 {
+  padding: calc(var(--spacing) * 1.5) calc(var(--spacing) * 3) calc(var(--spacing) * 2) calc(var(--spacing) * 6) !important;
+  background-color: color-mix(in oklab, var(--color-surface-secondary) 45%, transparent) !important;
+  border-top: 1px solid color-mix(in oklab, var(--color-border) 65%, transparent) !important;
+  border-bottom: 1px solid color-mix(in oklab, var(--color-border) 65%, transparent) !important;
+}
+
+.group\/chat-card > div.space-y-1 > div:last-child div[data-slot="collapsible-content"] > div.pl-2 {
+  border-bottom: 0 !important;
+}
+
+.group\/chat-card > div.space-y-1 div[data-slot="collapsible-content"] > div.pl-2 > div.my-1.min-w-0 {
+  margin-block: 0 !important;
+  padding-block: calc(var(--spacing) * 0.5) !important;
+}
+
+.group\/chat-card > div.space-y-1 div[data-slot="collapsible-content"] > div.pl-2 > div.my-1.min-w-0 > div.flex.min-w-0.items-center.gap-2 > button:last-child:not(:first-child) {
+  width: 24px !important;
+  height: 24px !important;
+  padding: 0 !important;
+  border-radius: var(--radius-sm) !important;
+  color: var(--color-text-tertiary) !important;
+  opacity: 0.7;
+}
+
+.group\/chat-card > div.space-y-1 div[data-slot="collapsible-content"] > div.pl-2 > div.my-1.min-w-0 > div.flex.min-w-0.items-center.gap-2 > button:last-child:not(:first-child):hover {
+  color: var(--color-text) !important;
+  background-color: var(--color-background-secondary-ghost-hover) !important;
+  opacity: 1;
+}
+
+.group\/chat-card > div.space-y-1 div[data-slot="collapsible-content"] > div.pl-2 [data-native-chat-code-content] {
+  margin-left: calc(var(--spacing) * 5.5) !important;
+  margin-top: calc(var(--spacing) * 1.5) !important;
+  margin-bottom: var(--spacing) !important;
+  border: 1px solid var(--color-border) !important;
+  border-radius: var(--radius-md) !important;
+  background-color: var(--color-surface) !important;
 }
 
 /* PR Created / Merged Event Rows (`.group/event-row` — note: collapsible rows insert

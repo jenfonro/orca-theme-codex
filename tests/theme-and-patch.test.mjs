@@ -79,11 +79,47 @@ test('CSS override file contains valid balanced braces and targets verified Orca
     '--codex-icon-read',
     '--codex-icon-pencil',
     '--codex-icon-robot',
+    '--codex-icon-brain',
+    '--codex-icon-wrench',
     '--codex-subagent-avatar-0',
     '--codex-subagent-avatar-7'
   ]) {
     assert.ok(css.includes(`${token}:`), `Expected official icon token ${token}`);
   }
+
+  // Regression assertions for turn-diff partial badge placement, full-row sweep shimmer, reasoning & tool icons
+  assert.ok(
+    css.includes('.group\\/chat-card:has(> div.space-y-1) > div:first-child > span:nth-child(3)'),
+    'Expected turn-diff 3rd header span (e.g. partial diff) to be explicitly placed in right-side grid column'
+  );
+  assert.equal(
+    css.includes('span:last-child:not(:nth-child(2))'),
+    false,
+    'Must not leave 3rd header span unmatched when 4th hide button span is present'
+  );
+  assert.ok(
+    css.includes('button.group\\/tool-run[data-native-chat-tool-run-state="live"]') &&
+      css.includes('codex-row-mask-shimmer'),
+    'Expected full-row sweep shimmer on live tool-run summary'
+  );
+  assert.ok(
+    css.includes('button.group\\/reasoning:not(:has(> span.sr-only)) > span.truncate::before'),
+    'Expected reasoning fallback label rule for CLIs without duration'
+  );
+  assert.equal(
+    css.includes('.lucide-file, .lucide-file-text, .lucide-wrench'),
+    false,
+    'Must not conflate .lucide-wrench with document icons'
+  );
+  assert.ok(
+    css.includes('.group\\/chat-card > div.space-y-1 div[data-slot="collapsible-content"] > div.pl-2'),
+    'Expected turn-diff expanded edit drawer selector to match 4-level CollapsibleContent DOM'
+  );
+  assert.equal(
+    css.includes('.group\\/chat-card > div.space-y-1 > div > div > div.pl-2'),
+    false,
+    'Must not retain broken 3-level div.pl-2 selector'
+  );
 
   const svgDataUris = [...css.matchAll(/url\("data:image\/svg\+xml,([^"]+)"\)/g)];
   assert.ok(svgDataUris.length >= 36, `Expected official monochrome + light/dark subagent SVGs, found ${svgDataUris.length}`);
