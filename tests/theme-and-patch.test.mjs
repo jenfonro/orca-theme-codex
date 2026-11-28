@@ -21,6 +21,16 @@ import {
 } from '../lib/renderer-patcher.mjs';
 import activateWorker, { deactivate as deactivateWorker } from '../plugin/worker.mjs';
 
+function withNoAsar(fn) {
+  const prev = process.noAsar;
+  process.noAsar = true;
+  try {
+    return fn();
+  } finally {
+    process.noAsar = prev;
+  }
+}
+
 function writeMockAsar(asarPath, rendererFileSizes) {
   const rendererFiles = {};
   for (const [name, size] of Object.entries(rendererFileSizes)) {
@@ -47,7 +57,7 @@ function writeMockAsar(asarPath, rendererFileSizes) {
   preamble.writeUInt32LE(headerPickleSize, 4);
   preamble.writeUInt32LE(hdrPayloadLen, 8);
   preamble.writeUInt32LE(jsonBuf.length, 12);
-  fs.writeFileSync(asarPath, Buffer.concat([preamble, alignedJson]));
+  withNoAsar(() => fs.writeFileSync(asarPath, Buffer.concat([preamble, alignedJson])));
 }
 
 function buildSampleHtml(name, extraHeadLines = []) {
@@ -442,7 +452,7 @@ test('desktop app.asar patcher preserves exact byte length, upgrades legacy tags
     assert.equal(status.loaderExists, true);
     assert.equal(status.files.every((f) => f.patched && f.sizeAligned), true);
   } finally {
-    fs.rmSync(tmpRoot, { recursive: true, force: true });
+    withNoAsar(() => fs.rmSync(tmpRoot, { recursive: true, force: true }));
   }
 });
 
@@ -494,7 +504,7 @@ test('standalone Linux server layout uses content-hashed web assets, updates man
     const manifestAfterRestore = JSON.parse(fs.readFileSync(path.join(rendererDir, '.orca-web-client-files.json'), 'utf8'));
     assert.deepEqual(manifestAfterRestore, ['web-index.html', 'assets/client.css']);
   } finally {
-    fs.rmSync(tmpRoot, { recursive: true, force: true });
+    withNoAsar(() => fs.rmSync(tmpRoot, { recursive: true, force: true }));
   }
 });
 
@@ -631,7 +641,7 @@ test('plugin worker auto-patches on first activation, hides status item once syn
   } finally {
     if (prevEnv === undefined) delete process.env.ORCA_INSTALL_DIR;
     else process.env.ORCA_INSTALL_DIR = prevEnv;
-    fs.rmSync(tmpRoot, { recursive: true, force: true });
+    withNoAsar(() => fs.rmSync(tmpRoot, { recursive: true, force: true }));
   }
 });
 
@@ -657,4 +667,62 @@ test('passes official Orca CLI plugin validate & inspect when Orca is installed 
   });
   assert.ok(inspectOut.includes('Codex Light'));
   assert.ok(inspectOut.includes('Codex Dark'));
+});
+
+test('readAsarRendererSizes and applyRendererPatch work inside Electron ELECTRON_RUN_AS_NODE runtime (no EISDIR on app.asar)', (t) => {
+  const installDir = detectOrcaInstallDir();
+  if (!installDir) {
+    t.skip('Orca not installed on this machine');
+    return;
+  }
+  const electronExe =
+    process.platform === 'win32'
+      ? path.join(installDir, 'Orca.exe')
+      : process.platform === 'darwin'
+        ? path.join(installDir, 'MacOS', 'Orca')
+        : path.join(installDir, 'orca');
+  if (!fs.existsSync(electronExe)) {
+    t.skip('Electron desktop executable not found');
+    return;
+  }
+
+  const tmpRoot = fs.mkdtempSync(path.join(os.tmpdir(), 'orca-theme-codex-electron-'));
+  try {
+    const resourcesDir = path.join(tmpRoot, 'resources');
+    const rendererDir = path.join(resourcesDir, 'app.asar.unpacked', 'out', 'renderer');
+    fs.mkdirSync(path.join(rendererDir, 'assets'), { recursive: true });
+    const sample = buildSampleHtml('index.html', [
+      '    <script defer src="../../../orca-agy-multi-ui.js" data-orca-agy-multi="1"></script>'
+    ]);
+    fs.writeFileSync(path.join(rendererDir, 'index.html'), sample, 'utf8');
+    const expectedSize = Buffer.byteLength(sample, 'utf8');
+    writeMockAsar(path.join(resourcesDir, 'app.asar'), { 'index.html': expectedSize });
+
+    const probeScript = path.join(tmpRoot, 'probe.mjs');
+    const patcherUrl = new URL('../lib/renderer-patcher.mjs', import.meta.url).href;
+    fs.writeFileSync(
+      probeScript,
+      `import { applyRendererPatch, readAsarRendererSizes } from ${JSON.stringify(patcherUrl)};\n` +
+        `const sizes = readAsarRendererSizes(${JSON.stringify(resourcesDir)});\n` +
+        `const res = applyRendererPatch(${JSON.stringify(rendererDir)}, { resourcesDir: ${JSON.stringify(resourcesDir)} });\n` +
+        `console.log(JSON.stringify({ asarIndexSize: sizes.get('index.html'), patched: res.patchedFiles, needsReload: res.needsReload }));\n`,
+      'utf8'
+    );
+
+    const out = execFileSync(electronExe, [probeScript], {
+      encoding: 'utf8',
+      env: { ...process.env, ELECTRON_RUN_AS_NODE: '1' }
+    }).trim();
+    const parsed = JSON.parse(out.split(/\r?\n/).pop());
+    assert.equal(parsed.asarIndexSize, expectedSize);
+    assert.deepEqual(parsed.patched, ['index.html']);
+    assert.equal(parsed.needsReload, true);
+
+    const patched = fs.readFileSync(path.join(rendererDir, 'index.html'), 'utf8');
+    assert.equal(Buffer.byteLength(patched, 'utf8'), expectedSize);
+    assert.ok(patched.includes('data-orca-agy-multi="1"'));
+    assert.ok(patched.includes('data-orca-theme-codex="1"'));
+  } finally {
+    withNoAsar(() => fs.rmSync(tmpRoot, { recursive: true, force: true }));
+  }
 });
